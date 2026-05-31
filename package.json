@@ -1,9 +1,12 @@
 {
+  "homepage": "https://ahm-mrk-3570.github.io/js-location-finder",
   "name": "location-finder",
   "private": true,
   "version": "0.0.0",
   "type": "module",
   "scripts": {
+    "predeploy": "vite build",
+    "deploy": "gh-pages -d dist",
     "dev": "vite",
     "build": "vite build",
     "preview": "vite preview"
