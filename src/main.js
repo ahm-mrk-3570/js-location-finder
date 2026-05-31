@@ -7,7 +7,7 @@ form.addEventListener("submit", (e) => {
   const inputValue = input.value;
   let status;
 
-  const client = fetch(`http://api.zippopotam.us/us/${inputValue}`)
+  const client = fetch(`https://api.zippopotam.us/us/${inputValue}`)
     .then((res) => {
       status = res.status;
       return res.json();
